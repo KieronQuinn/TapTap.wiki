@@ -1,5 +1,3 @@
-# Battery and Optimisation
-
 Tap, Tap uses sensor data from your device in the background, which can be quite intensive on the CPU and battery. Some OEMs also may include features in their software that are designed to kill high-power apps that are in the background, which you will need to exclude Tap, Tap from for it to continue working.
 
 ## Disabling Battery Optimisation

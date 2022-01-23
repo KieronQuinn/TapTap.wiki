@@ -1,5 +1,3 @@
-# Quick Tap to Snap
-
 Quick Tap to Snap is a currently Pixel exclusive feature which allows you to use Snapchat while locked, albeit with a number of restrictions to prevent your account being accessible without unlocking.
 
 You're able to open Snapchat and take a Snap, but will need to unlock to send it, view others' Snaps, the map, or your friends list. [You can read more about Quick Tap to Snap here](https://investor.snap.com/news/news-details/2021/Snap-Inc.-and-Google-Partner-to-Bring-Quick-Tap-to-Snap-to-Pixel-6/default.aspx).

@@ -1,1 +1,1 @@
-todo
+Pick a page from the sidebar

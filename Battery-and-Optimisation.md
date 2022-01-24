@@ -23,6 +23,7 @@ As mentioned above, the core of Tap, Tap uses sensor data in the background, and
 | - | - | - | - |
 | Alarm | | ✅ |
 | App Showing | ✅ |
+| Battery Saver | ✅ |
 | Camera Showing | ✅ |
 | Charging | ✅ |
 | Display Off | | ✅ | System limitations prevent this being active |
